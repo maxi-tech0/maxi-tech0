@@ -90,8 +90,8 @@ I enjoy writing clean, maintainable code, exploring new technologies, and solvin
 ### GitHub Stats: <img align="right" width="100" height="100" alt="niche-goodnight-stock-market gif" src="https://github.com/user-attachments/assets/403eeef5-0c43-49a8-a8a8-d66758ac8e8d" />
 
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=Heckerman2281337&theme=dark"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Heckerman2281337&layout=compact&theme=dark"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=maxi-tech0&theme=dark"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=maxi-tech0&layout=compact&theme=dark"/>
 </p>
 
 <img src="divider.svg" width="100%" height="40" alt="" />
