@@ -72,11 +72,9 @@ I enjoy writing clean, maintainable code, exploring new technologies, and solvin
 
 #### Currently Learning
 
-* Microservices
 * Kubernetes
 * Kafka
 * gRPC
-
 
 #### Next Steps
 
